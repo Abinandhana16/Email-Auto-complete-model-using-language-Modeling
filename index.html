@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intelligent Email Auto-Complete</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <!-- Phosphor Icons for some extra premium feel -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+
+<body>
+    <div class="area">
+        <ul class="circles">
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+    </div>
+
+    <div class="main-container">
+        <header>
+            <i class="ph ph-envelope-simple-open glowing-icon"></i>
+            <h1>Intelligent Email Auto-Complete</h1>
+            <p class="subtitle">Stacked Bidirectional RNNs generating your next thoughts</p>
+        </header>
+
+        <main class="glass-panel">
+            <div class="editor-wrapper">
+                <textarea id="emailInput"
+                    placeholder="Start typing your email here... (e.g., 'Dear Sir I am writing to')"></textarea>
+                <div class="focus-ring"></div>
+            </div>
+
+            <div class="suggestions-container">
+                <div class="suggestions-header">
+                    <i class="ph ph-sparkle"></i>
+                    <span>Top Predictions</span>
+                </div>
+                <ul id="suggestionList" class="suggestion-list">
+                    <li class="placeholder-text fade-in">Waiting for your input...</li>
+                </ul>
+            </div>
+        </main>
+
+        <footer>
+            <div class="status">
+                <span class="status-dot"></span> Model Ready
+            </div>
+            <p class="instructions">Type organically and click the suggested words to auto-complete.</p>
+        </footer>
+    </div>
+
+    <!-- Link to the JavaScript logic file -->
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+
+</html>
